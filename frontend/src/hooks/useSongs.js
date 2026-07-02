@@ -6,7 +6,7 @@ const useSongs = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/songs")
+      .get("https://musice-backend.onrender.com/api/songs")
       .then((res) => setSongs(res.data))
       .catch((err) => console.log(err));
   }, []);

@@ -17,7 +17,7 @@ const Home = ({
         setCurrentIndex={setCurrentIndex}
       />
 
-      <Categories />
+      {/* <Categories /> */}
 
       <PopularSongs
         songs={songs}

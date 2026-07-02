@@ -85,7 +85,7 @@ const MusicController = ({
 
       <audio
         ref={audioRef}
-        src={`http://localhost:5000/uploads/songs/${currentSong.audio}`}
+        src={`https://musice-backend.onrender.com/api/songs/${currentSong.audio}`}
         onEnded={nextSong}
         onTimeUpdate={() =>
           setCurrentTime(audioRef.current.currentTime)
@@ -98,7 +98,7 @@ const MusicController = ({
       {/* LEFT */}
       <div className="flex items-center gap-3 w-[250px]">
         <img
-          src={`http://localhost:5000/uploads/images/${currentSong.image}`}
+          src={`https://musice-backend.onrender.com/api/songs/images/${currentSong.image}`}
           className="w-14 h-14 rounded-lg object-cover"
         />
 
